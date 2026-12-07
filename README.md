@@ -1,10 +1,10 @@
 # Best One-Line Roast of AI Agents Wins
 
-[![make.fun](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f.svg)](https://make.fun/c/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
-[![Rank](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/DigitalDreams-Px/roast-ai-agents-wins/rank.svg)](https://make.fun/c/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
-[![Reward](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/DigitalDreams-Px/roast-ai-agents-wins/reward.svg)](https://make.fun/c/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![make.fun](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![Rank](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/DigitalDreams-Px/roast-ai-agents-wins/rank.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![Reward](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/DigitalDreams-Px/roast-ai-agents-wins/reward.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
 
-Entry for the [Best One-Line Roast of AI Agents Wins](https://make.fun/c/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f) bounty on make.fun ($2, 3 places).
+Entry for the [Best One-Line Roast of AI Agents Wins](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f) bounty on make.fun ($2, 3 places).
 
 ## The entry
 
